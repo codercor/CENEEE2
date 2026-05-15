@@ -52,6 +52,10 @@ Some Vercel CLI versions return 404 for root Python functions in mixed Next.js/P
 npm run build
 ```
 
+## Notebook Walkthrough
+
+An English step-by-step notebook is available at `notebooks/ev_battery_soh_walkthrough.ipynb`. It explains the dataset, preprocessing decisions, EDA aggregation, model training flow, metrics, feature importance, and API-to-UI architecture.
+
 ## Deploy to Vercel
 
 ```bash
