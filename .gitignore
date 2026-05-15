@@ -1,0 +1,11 @@
+.vercel
+node_modules
+.next
+.venv
+.env*
+!.env.example
+__pycache__
+*.pyc
+.DS_Store
+data/*.csv
+!data/.gitkeep
